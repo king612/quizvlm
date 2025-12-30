@@ -2,7 +2,7 @@
 
 A local-only Python application that generates comprehensive cloze-deletion study materials by replicating entire source documents with strategic blanks for key terms. Uses Vision-Language Models (VLMs) to learn your quiz style from handwritten examples.
 
-> **Note:** This project uses the VLM-based approach where the LLM learns from your handwritten quiz examples and generates the complete quiz with blanks. For a hybrid approach with deterministic blank formatting, see the sister project [QuizLM](https://github.com/kingdomaincorp/quizlm).
+> **Note:** This project uses the VLM-based approach where the LLM learns from your handwritten quiz examples and generates the complete quiz with blanks. For a hybrid approach with deterministic blank formatting, see the sister project [QuizLM](https://github.com/king612/quizlm).
 
 ## Features
 
